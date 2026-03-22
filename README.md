@@ -66,16 +66,25 @@ dotnet run groupavg dep_id dev_commits < ../Seminar3/dev.csv
 ```
 
 ### Projection
+
+```bash
 dotnet run projection dev_name < ../Seminar3/dev.csv
+```
 
 ### Where
+```bash
 dotnet run where dep_id 2 < ../Seminar3/dev.csv
+```
 
 ### Join
+```bash
 dotnet run join dep_id dep_id ../Seminar3/dep.csv < ../Seminar3/dev.csv
+```
 
 ### GroupAvg
+```bash
 dotnet run groupavg dep_id dev_commits < ../Seminar3/dev.csv
+```
 
 ---
 # 👨‍💻 Автор
