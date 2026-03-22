@@ -58,6 +58,7 @@ dotnet run
 ## ▶️ Запуск
 
 ```bash
+cd ./Seminar3_Csv &&
 dotnet run projection dev_name < ../Seminar3/dev.csv && echo "-----" && \
 dotnet run where dep_id 2 < ../Seminar3/dev.csv && echo "-----" && \
 dotnet run join dep_id dep_id ../Seminar3/dep.csv < ../Seminar3/dev.csv && echo "-----" && \
